@@ -1,7 +1,7 @@
 # The title and description of the registry, shown in its site
 registry:
-  title: Feature registry
-  description: Features computed with junifer
+  title: HCP
+  description: Features computed with junifer on the Human Connectome Project (HCP) datasets
 
 # The families of the values of the parameters of the markers (e.g., of the
 # parcellations), to filter the features by family and by variant (e.g., the
@@ -71,6 +71,16 @@ mappings:
       tags:
         - HCP1200
       description: HCP1200 3T/7T MR scans from young healthy adults twins and non-twin siblings (ages 22-35)
+
+    - class: DataladHCP1200fMRIPrep
+      display_name: HCP-YA (fMRIPrep 25.1.4)
+      tags:
+        - HCP1200
+        - fMRIPrep
+      description: fMRIPrep 25.1.4 derivatives of the WU-Minn HCP1200 (HCP 
+        Young Adult) 3T resting-state scans from young healthy adults twins and
+        non-twin siblings (ages 22-35). Each run (REST1 and REST2, with LR and
+        RL phase encodings) is a separate element.
 
     - class: DataladAOMICID1000
       display_name: AOMIC ID1000
